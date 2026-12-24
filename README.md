@@ -30,7 +30,7 @@ Before you can run the application, you must configure your environment variable
 1.  Clone the repository:
     ```bash
     git clone https://github.com/AnantSom/youtube-ai-quizzer.git
-    cd mcq-url
+    cd youtube-ai-quizzer
     ```
 
 2.  Create a file named `.env` in the root of the project directory. You can create it manually or by copying the example if one exists.
